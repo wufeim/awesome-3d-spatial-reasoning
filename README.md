@@ -6,6 +6,12 @@ A curated list of datasets, papers, and codebases on 3D spatial reasoning.
 
 ## Papers
 
+> **Spatial-Interactor: Learning Spatial Reasoning through Interaction with the Observable Physical World**<br/>
+> [![arXiv](https://img.shields.io/badge/arXiv-2609.23038-b31b1b.svg)](https://arxiv.org/abs/2609.23038)
+> [![webpage](https://img.shields.io/badge/webpage-9cf)](https://zju-omniai.github.io/Spatial-Interactor/)
+> [![HuggingFace](https://img.shields.io/badge/Hugging%20Face-LSI--108K-FFD21E?logo=huggingface)](https://huggingface.co/datasets/kagakouko/LSI-108K)
+> [![GitHub](https://img.shields.io/badge/GitHub-Spatial--Interactor-000?logo=github&logoColor=fff)](https://github.com/ZJU-OmniAI/Spatial-Interactor)
+
 > **Seeing from Another Perspective: Evaluating Multi-View Understanding in MLLMs**<br/>
 > [![arXiv](https://img.shields.io/badge/arXiv-2504.15280-b31b1b.svg)](https://arxiv.org/abs/2504.15280)
 > [![webpage](https://img.shields.io/badge/webpage-9cf)](https://danielchyeh.github.io/All-Angles-Bench/)
