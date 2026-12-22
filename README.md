@@ -6,6 +6,11 @@ A curated list of datasets, papers, and codebases on 3D spatial reasoning.
 
 ## Papers
 
+> **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**<br/>
+> [![arXiv](https://img.shields.io/badge/arXiv-2610.32177-b31b1b.svg)](https://arxiv.org/abs/2610.32177)
+> [![webpage](https://img.shields.io/badge/webpage-9cf)](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)
+> [![GitHub](https://img.shields.io/badge/Repo-GitHub-green)](https://github.com/neuroailab/psi-0.6)
+
 > **Seeing from Another Perspective: Evaluating Multi-View Understanding in MLLMs**<br/>
 > [![arXiv](https://img.shields.io/badge/arXiv-2504.15280-b31b1b.svg)](https://arxiv.org/abs/2504.15280)
 > [![webpage](https://img.shields.io/badge/webpage-9cf)](https://danielchyeh.github.io/All-Angles-Bench/)
